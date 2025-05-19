@@ -2,7 +2,7 @@
 
 ## Overview
 
-**tetris_v1** is a feature-rich Tetris game written in `JavaScript`, offering a variety of exciting enhancements and gameplay modes.
+**tetris_v1** is a feature-rich `Tetris` game written in `JavaScript`, offering a variety of exciting enhancements and gameplay modes.
 
 ### Features
 
