@@ -15,10 +15,8 @@ const windows =
                 <div class="game display"></div>
             </div>
             <div id="footer">
-                <img src="${get_src("main", "footer_1")}" class="footer-img left"></img>
-                ${html_creator.parse(get_footer_date())}
-                <img src="${get_src("main", "footer_2")}" class="footer-img left"></img>
-            </div>    
+                <img src="${get_src("main", "footer")}" class="footer-img left"></img>
+            </div>
         </div>
     `,
     [WindowName.menu]:

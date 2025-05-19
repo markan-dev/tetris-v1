@@ -194,12 +194,3 @@ function state_of_game_is(state)
 {
     return game != null && game.state == state
 }
-
-function get_footer_date()
-{
-    const cur_date = new Date().getFullYear()
-    if(cur_date > data.creation_date)
-        return (data.creation_date + "-" + cur_date)
-    else
-        return data.creation_date 
-}
