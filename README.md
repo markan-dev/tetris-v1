@@ -22,9 +22,12 @@
     - **Extended**: `1-5` pixel bricks `without` modifiers and multipliers
     - **Extreme**: `1-5` pixel bricks `with` modifiers and multipliers
     - **Custom**: `custom` bricks `with` modifiers and multipliers
+    - **Secret**: ???
+- **Saving Best Scores**
 - **Mobile Compatibility**
 - **Music & Sounds**
-- **Saving Best Scores**
+- **Bonus display**
+- **Auto-pause**
 
 ![showcase](examples/showcase.gif)
 
