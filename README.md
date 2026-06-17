@@ -5,7 +5,7 @@
 ![showcase](examples/showcase.gif)
 
 > [!NOTE]
-> This project is hosted on <https://markan.codeberg.page/tetris_v1>.
+> This project is hosted on <https://markan.codeberg.page/tetris-v1>.
 
 **Tetris V1** is a feature-rich `Tetris` game written in `JavaScript`, offering
 a variety of exciting enhancements and gameplay modes.
