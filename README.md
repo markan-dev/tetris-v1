@@ -1,8 +1,8 @@
 # Tetris V1
 
-## Overview
-
 ![showcase](examples/showcase.gif)
+
+## Overview
 
 > [!NOTE]
 > This project is hosted on <https://markan.codeberg.page/tetris-v1>.
